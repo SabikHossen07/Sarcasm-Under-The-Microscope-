@@ -1,0 +1,10 @@
+issue,how we found it,rows affected,decision
+Missing values,empty cells and blank text,0,Nothing to fix
+Exact duplicates,same text appears more than once,6,Keep the first copy
+Near-duplicates,almost identical comments (similarity 0.9+),239,"Keep, but remember they can inflate test accuracy"
+"Extra or double spaces, line breaks",spacing around and inside text,408,Trim and collapse to single spaces
+Look-alike full stops,'|' and '۔' used for '।',26,Change them to '।'
+English letters or digits,stray Latin letters or digits,1,"Keep, add a flag column"
+Very long comments,100 or more words,51,"Keep, add a flag; cap the length feature"
+Row order leak,file is sorted by label,25636,Shuffle the rows (fixed seed)
+id leak,"ids from 27,243 up are all sarcastic",1878,Never use id as a feature

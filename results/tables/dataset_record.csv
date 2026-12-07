@@ -1,0 +1,14 @@
+,value
+Name,Ben-Sarc: Bengali Sarcasm Detection Corpus
+Source,"Public Bangla Facebook pages; Lora et al. (2024), doi:10.1017/nlp.2024.11"
+Licence,"CC BY-NC-SA 4.0 (non-commercial, credit the authors)"
+Data objects,one Bangla comment per row
+Number of records,"25,636"
+Number of attributes,3
+Numerical attributes,id (identifier only)
+Categorical / binary attributes,Polarity (target)
+Text attribute,Text
+Target,"Polarity: 1 sarcastic, 0 not sarcastic"
+Class balance,"12,818 sarcastic, 12,818 not sarcastic"
+Missing values,0
+Limitations,"Only 3 raw attributes; no source page, date or author column; labels come from human annotators"

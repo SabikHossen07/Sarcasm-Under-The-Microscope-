@@ -1,0 +1,7 @@
+measure,value
+test comments,5126.0
+comments where a rule fires,1324.0
+coverage (%),25.8
+rule accuracy where it fires (%),74.3
+Naive Bayes accuracy on those same comments (%),76.7
+Naive Bayes accuracy on all comments (%),71.1

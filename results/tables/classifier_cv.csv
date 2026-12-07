@@ -1,0 +1,14 @@
+model,setting,CV accuracy,CV F1,best
+Naive Bayes (words),alpha = 0.05,0.7116,0.7172,False
+Naive Bayes (words),alpha = 0.1,0.7136,0.7186,False
+Naive Bayes (words),alpha = 0.3,0.7154,0.7189,False
+Naive Bayes (words),alpha = 0.5,0.7162,0.7187,True
+Naive Bayes (words),alpha = 1.0,0.7158,0.7167,False
+Decision Tree (words),"max depth = 10, min leaf = 1",0.5416,0.6728,False
+Decision Tree (words),"max depth = 40, min leaf = 1",0.5674,0.4418,False
+Decision Tree (words),"max depth = no limit, min leaf = 1",0.608,0.6095,True
+Decision Tree (words),"max depth = no limit, min leaf = 20",0.6076,0.6128,False
+Decision Tree (style features),"max depth = 3, min leaf = 1",0.5658,0.6215,False
+Decision Tree (style features),"max depth = 5, min leaf = 1",0.5709,0.5758,False
+Decision Tree (style features),"max depth = 8, min leaf = 1",0.5745,0.5621,True
+Decision Tree (style features),"max depth = no limit, min leaf = 20",0.5573,0.5358,False

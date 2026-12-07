@@ -1,0 +1,11 @@
+data,measure,same-label neighbours (%),average words of neighbours
+A,cosine,58.2,9.5
+A,euclidean,58.2,9.5
+A,manhattan,54.4,4.4
+B,cosine,58.2,9.5
+B,euclidean,51.0,4.3
+B,manhattan,51.5,4.2
+C,euclidean,50.5,15.2
+C,manhattan,50.4,15.2
+D,cosine,54.9,10.5
+D,euclidean,53.9,10.4

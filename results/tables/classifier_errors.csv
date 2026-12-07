@@ -1,0 +1,9 @@
+mistake,P(sarcastic),words,text
+"called sarcastic with high confidence, actually not",0.926,9,বসুন্ধরার খবর নাই বিল মেলি রে নিয়া পুজা করতেছে
+"called sarcastic with high confidence, actually not",0.924,4,ছাগল আবাল গরু পাটা।
+"called sarcastic with high confidence, actually not",0.921,11,কারন হা হা রিয়্যাক্ট দিয়ে আমার মনে আর শান্তি পাচ্ছি নাহ ।
+"called sarcastic with high confidence, actually not",0.905,7,বিয়ে শাদী বাদ দিয়া খানাপিনা খাও বালিকা ।
+"called not sarcastic with high confidence, actually sarcastic",0.069,21,আমি সর্বকালের সবার সেরা ব্যাটসম্যান বোলার ফিল্ডার কিপার সবার সেরা ক্রিকেটার আমি সবসময় দলের চয়েজ এইবার শ্রীলঙ্কা সফরে ডাবল সেঞ্চুরি হাকাব
+"called not sarcastic with high confidence, actually sarcastic",0.071,12,জঙ্গি শব্দটা মুসলমানদের জন্য ব্যবহার করা হয় । অন্যদের জন্য ব্যবহার করলে দোষ ।
+"called not sarcastic with high confidence, actually sarcastic",0.078,4,আল্লাহ সেফা দান করুক ।
+"called not sarcastic with high confidence, actually sarcastic",0.102,25,আমরা এ ম্যাচে উন্নতি করছি । আগের ম্যাচের মতো অলআউট হই নাই । সাকিব আল হাসান এমপি খেলায় কারচুপি হয়েছে । আমাদের পোলিং এজেন্টদের রান গুনতে দেওয়া

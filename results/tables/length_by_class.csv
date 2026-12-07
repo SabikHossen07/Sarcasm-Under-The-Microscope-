@@ -1,0 +1,5 @@
+,word_count,word_count,char_len,char_len,avg_word_len,avg_word_len
+,mean,median,mean,median,mean,median
+label,,,,,,
+Not sarcastic,13.25,10.0,76.41,59.0,4.71,4.62
+Sarcastic,14.2,11.0,79.53,64.0,4.55,4.5

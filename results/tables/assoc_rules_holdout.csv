@@ -1,0 +1,4 @@
+class,rules,"average confidence, training","average confidence, test",still above 50% on test,still 65% or more on test
+not sarcastic,15,0.762,0.762,15,14
+sarcastic,17,0.761,0.763,17,15
+all,32,0.762,0.763,32,29

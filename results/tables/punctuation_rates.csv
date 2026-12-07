@@ -1,0 +1,5 @@
+,Not sarcastic,Sarcastic,difference (pts),p-value
+Bangla full stop,63.65,54.26,-9.39,1.2e-52
+Question mark ?,12.92,13.94,1.01,0.018
+Exclamation !,9.06,11.6,2.54,2.6e-11
+"Comma ,",0.12,1.12,1.0,7.4e-24

@@ -1,0 +1,32 @@
+kind,orig_id,label,words,text,note
+no scored word,14996,Sarcastic,3,মেও মেও মেও।,
+no scored word,7431,Not sarcastic,4,উদোর পিণ্ডি বুধোর ঘাড়ে ।,
+no scored word,29177,Sarcastic,3,আহো ভাতিজি আহো,
+no scored word,10717,Sarcastic,3,ইয়াক্কা বুন বুন ।,
+no scored word,3838,Sarcastic,3,সয়তান লারে চারে,
+no scored word,13715,Sarcastic,6,পীরে কামেল আউলাতে আউলিয়া উম্মে পরীবানু ।,
+no scored word,3305,Sarcastic,4,টুন টুনা টুন টুন ।,
+no scored word,27580,Sarcastic,3,জিনে লারে চারে ।,
+no scored word,4440,Sarcastic,14,বিনোদবিনোদবিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ বিনোদ,
+no scored word,1565,Not sarcastic,7,রাব্বির হাম হুমা কামা রাব্বা ইয়ানী সাগীরা,
+no scored word,26713,Not sarcastic,4,রাজাঝীর দিঘির পাড় ফেনী ।,
+no scored word,1895,Sarcastic,5,হামারা মর্জি হাম নেহি জিতেঙ্গে,
+no scored word,19191,Not sarcastic,3,আসসালামুআলাইকুম ওয়ারাহমাতুল্লাহি ওয়াবারাকাতুহ !,
+no scored word,13542,Not sarcastic,3,সত্যের সন্ধানে নির্ভীক ।,
+no scored word,2330,Sarcastic,3,এগো জ্বালায় দিশেহারা !,
+no scored word,4213,Sarcastic,3,ফারজানা মিতিলা কুতায়,
+no scored word,4356,Sarcastic,3,সাবরিনা তরঙ্গ খাওয়াও,
+no scored word,1511,Sarcastic,5,দেশটার মাইজে লসডাউন চলবার লাগচে ।,
+no scored word,27243,Sarcastic,4,টুসি দেকতে কুব চোন্দর ।,
+no scored word,13359,Sarcastic,3,হোনদি ভূট খাঁ।,
+no scored word,28340,Sarcastic,3,গানজা খাবিনি বাইসটেক ?,
+far from its k-Means centre,2835,Sarcastic,3,তই আঁই কিত্তাম,"C1, closeness 0.02"
+far from its k-Means centre,17917,Sarcastic,3,বিয়ানতুবালা কিতা করোগো ?,"C1, closeness 0.02"
+far from its k-Means centre,5816,Sarcastic,4,ঘামে মাখা স্থল হস্তী,"C1, closeness 0.03"
+far from its k-Means centre,12988,Sarcastic,3,আইফোনের দামে জিলাপী।,"C1, closeness 0.03"
+far from its k-Means centre,11142,Sarcastic,13,ওবা অতো আশ্বাস নিশ্বাসর দরকার কিতা ? খও ওবায় আমরার সুতারকান্দি বায়দি কোনাকুনি আইত্তা ।,"C1, closeness 0.04"
+far from its k-Means centre,14133,Not sarcastic,3,ভাল মনো মুগ্ধকর।,"C1, closeness 0.04"
+far from its k-Means centre,29524,Sarcastic,3,কেউ তরমুজগুলো ফাটাক ।,"C1, closeness 0.04"
+far from its k-Means centre,5335,Sarcastic,4,কাকলি ভার্সেস নিউ খুবসুরৎ,"C1, closeness 0.04"
+tiny hierarchical cluster,19102,Not sarcastic,8,দাম বৃদ্ধিকারি মধ্যস্বত্বভোগী ব্যবসায়ীদের প্রচুর জরিমানা করা হোক ।,H1
+tiny hierarchical cluster,2300,Sarcastic,8,এইগুলোই প্যান্টের উপরে জাইঙ্গা পড়ে নিজেকে সুপারম্যান ভাবে,H2

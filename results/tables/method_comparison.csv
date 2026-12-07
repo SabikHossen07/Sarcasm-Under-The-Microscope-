@@ -1,0 +1,10 @@
+technique,method,result,interpretation
+Clustering,k-Means (k = 3),"silhouette 0.019, biggest cluster 76%, clusters share 3.7% of variation","Weak structure: groups are writing styles (questions, negations), not the label"
+Clustering,"Hierarchical, Ward (k = 3)","silhouette 0.007, biggest cluster 95.8%, agreement with k-Means (ARI) -0.01",Even weaker; leaves one huge group and a few small ones
+Similarity,TF-IDF + cosine,10 nearest neighbours share the label 58.2% of the time,Similar words only weakly point to the same label
+Similarity,Manhattan on TF-IDF,54.4% same label; neighbours average 4.4 words,Biased to very short comments
+Classification,Naive Bayes (words),"accuracy 71.1%, F1 0.711",Best predictor; reads topic and register from the words
+Classification,Decision Tree (words),"accuracy 60.9%, F1 0.606",Memorises single comments (very deep tree)
+Classification,Decision Tree (style features),"accuracy 57.7%, F1 0.552",Style alone is barely better than guessing
+Association rules,word -> label rules (confidence >= 70%),32 rules; test confidence 76% (training 76%); cover 26% of comments; accuracy where they fire 74%,"Explainable and fairly accurate, but speak for only about a quarter of comments"
+Association rules,style rules (support >= 2%),"best lift 1.23, test lift 1.22",Frequent but nearly useless for the label

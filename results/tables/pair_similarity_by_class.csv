@@ -1,0 +1,4 @@
+pair type,average cosine,share with at least one common word (%)
+sarcastic - sarcastic,0.008,18.8
+not sarcastic - not sarcastic,0.0079,16.5
+sarcastic - not sarcastic,0.0077,18.2

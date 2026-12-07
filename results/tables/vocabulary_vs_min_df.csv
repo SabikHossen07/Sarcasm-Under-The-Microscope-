@@ -1,0 +1,7 @@
+min_df (word in at least N comments),words kept,% of all word occurrences covered
+1,39449,100.0
+2,17184,93.5
+3,11914,90.4
+5,7719,86.2
+10,4344,79.7
+20,2354,71.8

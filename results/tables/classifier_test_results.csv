@@ -1,0 +1,5 @@
+model,setting,accuracy,95% margin,precision (sarcastic),recall (sarcastic),F1 (sarcastic),macro F1
+Naive Bayes (words),alpha = 0.5,0.711,0.012,0.711,0.712,0.711,0.711
+Decision Tree (words),"max depth = no limit, min leaf = 1",0.609,0.013,0.611,0.601,0.606,0.609
+Decision Tree (style features),"max depth = 8, min leaf = 1",0.577,0.014,0.587,0.52,0.552,0.576
+Random guess (reference),-,0.5,,0.5,0.5,0.5,0.5

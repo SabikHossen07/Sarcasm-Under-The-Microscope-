@@ -1,0 +1,7 @@
+,mean,std,min,max,correlation with label
+word_count_capped,13.44,9.77,2.0,60.0,0.053
+avg_word_len,4.63,0.76,1.0,15.0,-0.105
+n_danda,0.91,1.21,0.0,36.0,-0.066
+n_question,0.16,0.44,0.0,7.0,0.017
+n_exclaim,0.13,0.44,0.0,10.0,0.041
+n_comma,0.01,0.09,0.0,5.0,0.059

@@ -1,0 +1,11 @@
+rule,support (%),confidence,lift,test confidence,test lift,frequent,reliable,interesting,useful
+Bangla full stop + short (<= 8 words)  ->  NOT SARCASTIC,10.1,0.613,1.23,0.608,1.22,yes,no,no,no
+Bangla full stop  ->  NOT SARCASTIC,31.8,0.539,1.08,0.542,1.08,yes,no,no,no
+exclamation mark + long (15+ words)  ->  SARCASTIC,2.7,0.612,1.22,0.594,1.19,yes,no,no,no
+কামনা  ->  NOT SARCASTIC,0.6,0.865,1.73,0.929,1.86,no,yes,yes,yes
+আল্লাহ  ->  NOT SARCASTIC,1.2,0.839,1.68,0.836,1.67,no,yes,yes,yes
+ভালোবাসা  ->  NOT SARCASTIC,0.5,0.827,1.65,0.792,1.58,no,yes,yes,no
+দিয়া  ->  SARCASTIC,0.6,0.837,1.67,0.889,1.78,no,yes,yes,no
+খেয়ে  ->  SARCASTIC,0.6,0.818,1.64,0.756,1.51,no,yes,yes,yes
+পরি  ->  SARCASTIC,0.5,0.791,1.58,0.741,1.48,no,yes,yes,no
+সাকিব  ->  NOT SARCASTIC,2.3,0.739,1.48,0.77,1.54,yes,yes,yes,yes

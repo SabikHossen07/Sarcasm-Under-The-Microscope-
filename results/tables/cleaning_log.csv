@@ -1,0 +1,6 @@
+step,rows left,note
+Original file,25636,
+Tidy spaces and full stops,25636,text changed in 434 rows
+Remove repeated comments,25629,7 rows removed
+Flag English/digit and very long comments,25629,"1 flagged for English/digits, 51 flagged as long"
+Shuffle rows (seed 42),25629,removes the sorted-by-label order

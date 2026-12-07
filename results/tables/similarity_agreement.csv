@@ -1,0 +1,9 @@
+comparison,shared neighbours out of 10 (average share)
+A: cosine vs Euclidean,1.0
+A: cosine vs Manhattan,0.336
+A: Euclidean vs Manhattan,0.336
+B: cosine vs Euclidean,0.349
+B: cosine vs Manhattan,0.271
+C: Euclidean vs Manhattan,0.933
+D: cosine vs Euclidean,0.524
+A cosine vs D cosine (full words vs SVD-100),0.059

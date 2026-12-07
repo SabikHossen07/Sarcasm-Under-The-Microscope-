@@ -1,0 +1,7 @@
+model,class,precision,recall,F1,test comments
+Naive Bayes (words),Not sarcastic,0.711,0.71,0.711,2563
+Naive Bayes (words),Sarcastic,0.711,0.712,0.711,2563
+Decision Tree (words),Not sarcastic,0.607,0.617,0.612,2563
+Decision Tree (words),Sarcastic,0.611,0.601,0.606,2563
+Decision Tree (style features),Not sarcastic,0.569,0.634,0.6,2563
+Decision Tree (style features),Sarcastic,0.587,0.52,0.552,2563
