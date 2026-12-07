@@ -103,23 +103,6 @@ Similarity percentages represent the share of nearest neighbours with the same l
 
 ![Saved association rule visualization](assets/fig16_association_rules.png)
 
-## Repository structure
-
-```text
-Sarcasm-Under-the-Microscope/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── assets/                       # Selected saved notebook charts
-├── notebooks/
-│   └── project_analysis.ipynb   # Complete analysis notebook
-├── data/
-│   ├── original/                # Place the downloaded Excel dataset here
-│   └── cleaned/                 # Generated when the notebook runs
-└── results/
-    ├── figures/                 # Generated PNG charts
-    └── tables/                  # Generated CSV evidence and metrics
-```
 
 ## Getting started
 
